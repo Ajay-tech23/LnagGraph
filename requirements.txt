@@ -1,0 +1,6 @@
+langchain
+langchain-mistralai
+python-dotenv
+langgraph
+streamlit
+langchain_community
